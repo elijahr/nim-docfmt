@@ -7,5 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Updated Polyform template from `v0.2.2` to `v0.8.1` (bounded test runner, `just test-fast` bundled unit tests, cross-workspace `ccache`/`-ffile-prefix-map` support, Nimony compatibility check, and repository protection/onboarding scripts).
+
 ### Added
 - Initial project scaffolding via Polyform.
